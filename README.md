@@ -1,39 +1,34 @@
-# Chirpy Starter
+# CodeHub
 
-[![Gem Version](https://img.shields.io/gem/v/jekyll-theme-chirpy)][gem]&nbsp;
-[![GitHub license](https://img.shields.io/github/license/cotes2020/chirpy-starter.svg?color=blue)][mit]
+CodeHub 是 [harrysun-code](https://github.com/harrysun-code) 的个人技术博客，站点地址：[https://codehub.com.cn](https://codehub.com.cn)。基于 Jekyll 与 [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) 主题，主要记录编程学习与数据库相关内容。
 
-A minimal, ready-to-use template for creating a blog with the [**Chirpy**][chirpy] Jekyll theme. Get up and running in minutes with all critical files pre-configured.
+目前发布的文章：[构建一个简单的数据库](https://codehub.com.cn/posts/db-tutorial/) —— 用 C 语言从零实现 SQLite 克隆的完整中文教程，涵盖 REPL、SQL 编译器、虚拟机、B 树及节点拆分。
 
-## Why This Starter Exists
+GitHub：https://github.com/harrysun-code
 
-When installing Chirpy through [RubyGems.org][gem], Jekyll can only read a subset of theme files (`_data`, `_layouts`, `_includes`, `_sass`, `assets`) and limited `_config.yml` options from the gem. As a result, users cannot enjoy the full out-of-the-box experience that Chirpy offers.
+## 本地运行
 
-To unlock all features, the following files must be present in your Jekyll site:
+需要 Ruby 3.4 环境：
 
 ```shell
-.
-├── _config.yml
-├── _plugins
-├── _tabs
-└── index.html
+bundle install
+bundle exec jekyll serve
 ```
 
-This starter bundles those files from the latest **Chirpy** release along with a [CD][CD] workflow, so you can start writing immediately.
+浏览器访问 http://localhost:4000 。`Gemfile.lock` 未纳入版本管理，属正常情况。
 
-## Usage
+## 目录结构
 
-Check out the [theme's docs](https://github.com/cotes2020/jekyll-theme-chirpy/wiki).
+- `_posts/`：文章（Markdown）
+- `_tabs/`：导航页面（关于、归档、分类、标签）
+- `assets/img/`：图片等静态资源
+- `_config.yml`：站点配置（域名、语言、评论等）
+- `.github/workflows/pages-deploy.yml`：GitHub Actions 自动部署
 
-## Contributing
+## 部署
 
-This repository is automatically updated with new releases from the theme repository. If you encounter any issues or want to contribute to its improvement, please visit the [theme repository][chirpy] to provide feedback.
+推送到 `main` 分支后，GitHub Actions 会自动构建并发布到 GitHub Pages。自定义域名通过仓库中的 `CNAME` 文件与 `_config.yml` 中的 `url` 配置。
 
-## License
+## 主题与许可
 
-This work is published under [MIT][mit] License.
-
-[gem]: https://rubygems.org/gems/jekyll-theme-chirpy
-[chirpy]: https://github.com/cotes2020/jekyll-theme-chirpy/
-[CD]: https://en.wikipedia.org/wiki/Continuous_deployment
-[mit]: https://github.com/cotes2020/chirpy-starter/blob/master/LICENSE
+本站使用 [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) 主题，遵循 [MIT 许可](https://github.com/cotes2020/chirpy-starter/blob/master/LICENSE)。
