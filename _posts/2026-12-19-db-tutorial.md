@@ -1,5 +1,5 @@
 ---
-title: 一起来构建一个简单的数据库
+title: 构建一个简单的数据库
 date: 2026-12-19
 categories: [database]
 tags: [sqlite, c, btree, tutorial]
