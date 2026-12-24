@@ -2,7 +2,11 @@
 
 CodeHub 是 [harrysun-code](https://github.com/harrysun-code) 的个人技术博客，站点地址：[https://codehub.com.cn](https://codehub.com.cn)。基于 Jekyll 与 [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) 主题，主要记录编程学习与数据库相关内容。
 
-目前发布的文章：[构建一个简单的数据库](https://codehub.com.cn/posts/db-tutorial/) —— 用 C 语言从零实现 SQLite 克隆的完整中文教程，涵盖 REPL、SQL 编译器、虚拟机、B 树及节点拆分。
+目前发布的系列教程：
+
+- [构建一个简单的数据库](https://codehub.com.cn/posts/db-tutorial/) —— 用 C 语言从零实现 SQLite 克隆的完整中文教程，涵盖 REPL、SQL 编译器、虚拟机、B 树及节点拆分。
+- [构建一款完整的游戏：BYTEPATH 教程](https://codehub.com.cn/posts/bytepath/) —— 用 Lua 与 LÖVE 引擎从零开发完整游戏的中文教程。
+- [构建你自己的文本编辑器](https://codehub.com.cn/posts/kilo-tutorial/) —— 用 C 语言分 184 步从零实现 kilo 文本编辑器的中文教程，涵盖原始模式、终端 I/O、滚动、搜索与语法高亮。
 
 GitHub：https://github.com/harrysun-code
 
